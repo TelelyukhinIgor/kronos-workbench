@@ -22,7 +22,7 @@ The contribution here is the **workbench**: market adapters, a browser interface
 
 The Kronos model itself was created by its upstream authors. This repository does not claim authorship of it.
 
-Built by **Igor Telelyukhin**, who organizes how people and businesses work with AI where mistakes are expensive. This workbench is a published research tool. Independent stress testing of trading strategies is a [separate consulting practice](https://github.com/TelelyukhinIgor/TelelyukhinIgor/blob/main/docs/strategy-validation.md).
+Built by **Igor Telelyhin**, who organizes how people and businesses work with AI where mistakes are expensive. This workbench is a published research tool. Independent stress testing of trading strategies is a [separate consulting practice](https://github.com/TelelyukhinIgor/TelelyukhinIgor/blob/main/docs/strategy-validation.md).
 
 ## For technical due diligence
 
@@ -151,7 +151,7 @@ Original workbench code and documentation are under the [PolyForm Noncommercial 
 
 ### Credits
 
-Workbench engineering and product direction: **Igor Telelyukhin**, developed with AI assistance.
+Workbench engineering and product direction: **Igor Telelyhin**, developed with AI assistance.
 
 Upstream model: [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos), commit `67b630e67f6a18c9e9be918d9b4337c960db1e9a`.
 
@@ -160,6 +160,6 @@ Upstream model: [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos), com
 If you need an independent review of a trading process or strategy — especially where tail risk, grid or martingale structures, or overfitting are a concern — or if you want a local research workbench adapted to your own desk:
 
 - Email: [igor@telelyhin.com](mailto:igor@telelyhin.com)
-- LinkedIn: [Igor Telelyukhin](https://www.linkedin.com/in/igor-telelyukhin/)
+- LinkedIn: [Igor Telelyhin](https://www.linkedin.com/in/igor-telelyhin/)
 
 This repository is a demonstration of a local research tool. It does not install or start model inference until you run it yourself.
